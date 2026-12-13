@@ -1,23 +1,26 @@
-# SultryDolls app legal pages
+# SultryDolls app pages
 
-Static site for app-specific Terms of Use pages for DollCare Schedule, DollVault, and DollMetrics Guide.
+A static GitHub Pages site for DollCare Schedule, DollVault, and DollMetrics Guide.
 
-## Structure
+## Pages
 
-- `index.html` lists the three apps.
-- `dollcare/`, `dollvault/`, and `dollmetrics/` each have a dedicated terms page and URL.
-- `assets/legal.css` contains the shared responsive layout and app-specific accent colors.
+- / — app directory and shared support contact
+- /dollcare/ — DollCare presentation; /dollcare/privacy.html; /dollcare/terms.html
+- /dollvault/ — DollVault presentation; /dollvault/privacy.html; /dollvault/terms.html
+- /dollmetrics/ — DollMetrics presentation; /dollmetrics/privacy.html; /dollmetrics/terms.html
 
-## Content
+All apps link to Apple’s Standard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
-All three pages currently have English text. DollCare was transferred from its Shopify Terms of Use page. DollVault and DollMetrics were drafted from the current app features and purchase flows. The pages are Terms of Use and do not replace or serve as Privacy Policies.
+## App Store IDs
 
-Each app has a direct URL so App Store reviewers can open the Terms of Use for the app under review.
+- DollCare Schedule: 6758047718
+- DollMetrics Guide: 6758348183
+- DollVault: 6759059469
 
-Suggested final URLs:
+## Images
 
-- `/dollcare/`
-- `/dollvault/`
-- `/dollmetrics/`
+The presentation images in assets/images are copies of app artwork and screenshots previously used on the SultryDolls Shopify app pages. They are stored locally so GitHub Pages does not depend on Shopify’s CDN for site imagery. DollCare’s page includes its overview, feature screens, and statistics screenshots; DollMetrics and DollVault use their app overview artwork.
 
-The pages must not be used as Privacy Policy URLs. Each app must keep a separate URL that leads to its actual Privacy Policy.
+## Privacy copy maintenance
+
+The policies describe app behavior checked in source on 13 December 2026. Revisit the relevant privacy page and App Store Connect disclosures whenever analytics events, sync providers, data fields, or third-party SDKs change. App Store Connect should link to the matching privacy.html URL for each app.

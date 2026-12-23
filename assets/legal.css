@@ -32,7 +32,7 @@ a:hover { text-decoration: underline; }
 .site-shell { width: min(1080px, calc(100% - 36px)); margin: 0 auto; padding: 28px 0 58px; }
 .topline { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:18px; color:var(--muted); font-size:.92rem; }
 .language-switcher { display:inline-flex; flex:0 0 auto; align-items:center; gap:3px; padding:3px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.82); }
-.language-button { min-width:34px; min-height:30px; padding:4px 8px; border:0; border-radius:999px; background:transparent; color:var(--muted); font:inherit; font-size:.76rem; font-weight:850; cursor:pointer; }
+.language-button { display:inline-flex; align-items:center; justify-content:center; text-decoration:none; min-width:34px; min-height:30px; padding:4px 8px; border:0; border-radius:999px; background:transparent; color:var(--muted); font:inherit; font-size:.76rem; font-weight:850; cursor:pointer; }
 .language-button:hover { color:var(--ink); background:rgba(23,32,42,.06); }
 .language-button.is-active { color:#fff; background:var(--accent,var(--teal)); }
 .language-button:focus-visible { outline:2px solid var(--accent,var(--teal)); outline-offset:2px; }
